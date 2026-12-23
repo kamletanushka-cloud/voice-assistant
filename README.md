@@ -7,7 +7,8 @@ music and web search.
 
 **Live demo:** https://voice-assistant-qh0c.onrender.com
 
-![Voice Assistant](screenshot.png)
+![Voice Assistant](voice1.png)
+![Voice Assistant chat](voice2.png)
 
 ## Features
 
