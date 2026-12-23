@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Voice Assistant | Talk to Me</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <main class="assistant-page">
+
+        <p class="eyebrow">YOUR VOICE, YOUR ASSISTANT</p>
+
+        <h1>Hi, I'm listening.</h1>
+
+        <p class="subtitle">
+            Tap the mic and talk to me — weather, reminders,
+            music, maths, or just say good morning.
+        </p>
+
+        <button id="mic-button" class="mic-button" aria-label="Start listening">
+            🎙️
+        </button>
+
+        <p id="status-text" class="status-text">
+            Tap the mic to start
+        </p>
+
+        <div id="chat-history" class="chat-history">
+            <div class="bubble assistant-bubble">
+                Hello! Tap the mic and say something.
+            </div>
+        </div>
+
+        <div class="try-box">
+            <p>Try saying</p>
+            <ul>
+                <li>“Good morning”</li>
+                <li>“Weather in Indore”</li>
+                <li>“What is 47 plus 38?”</li>
+                <li>“Set a timer for 1 minute”</li>
+                <li>“Play Arijit Singh”</li>
+                <li>“Remind me to drink water”</li>
+                <li>“Take a note: buy coffee beans”</li>
+                <li>“Find cafes near me”</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Built by Tanushka · Python · Flask · Web Speech API · Open-Meteo</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
